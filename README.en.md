@@ -2,7 +2,9 @@
 
 # Blender 3D Studio
 
-> **Turn DeepSeek Harness into a full Blender 3D production studio: zero-window Headless Cycles GPU rendering, workflow recording & cross-project recipe replay, single-launch multi-shot packs, a pure-JS PBR GLB Mesh Viewer v3, atomic multi-hunk script patching, and optional loopback Live Bridge direct controls.**
+> **Light a model, frame your shots and render several camera angles in one batch.**
+
+Preview GLB models in DeepSeek Harness, compare rendered shots and record a workflow to reuse on another project. Install Blender 3.6 through 5.x locally. Render in the background or open the scene in Blender for further editing. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/dsh-blender-studio?color=2563eb)](https://www.npmjs.com/package/dsh-blender-studio)
 [![CI](https://github.com/STARDUSTLC666/dsh-blender-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/STARDUSTLC666/dsh-blender-studio/actions/workflows/ci.yml)

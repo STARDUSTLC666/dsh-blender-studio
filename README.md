@@ -2,7 +2,9 @@
 
 # Blender 3D Studio
 
-> **把 DeepSeek Harness 变成完整的 Blender 3D 生产工作台：零窗口 Headless Cycles GPU 渲染、工作流录制与配方一键复现、单启多机位摄影包、PBR 交互式 GLB 网格视口 v3、原子多段脚本补丁与可选本地回环 Live Bridge 直控。**
+> **给模型布光、设置机位，批量渲染同一场景的不同角度。**
+
+在 DeepSeek Harness 中预览 GLB 模型，对比多个镜头的渲染结果，再把操作录成可复用的工作流。需要本机安装 Blender 3.6 至 5.x。可在后台渲染，也可打开 Blender 继续编辑。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/dsh-blender-studio?color=2563eb)](https://www.npmjs.com/package/dsh-blender-studio)
 [![CI](https://github.com/STARDUSTLC666/dsh-blender-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/STARDUSTLC666/dsh-blender-studio/actions/workflows/ci.yml)
